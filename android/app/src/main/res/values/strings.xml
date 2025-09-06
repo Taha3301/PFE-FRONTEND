@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NexuShop</string>
+    <string name="title_activity_main">NexuShop</string>
+    <string name="package_name">com.nexushop.app</string>
+    <string name="custom_url_scheme">com.nexushop.app</string>
+</resources>

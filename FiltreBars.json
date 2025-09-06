@@ -1,0 +1,363 @@
+[
+    {
+        "domain": "Électronique",
+        
+        "categories": [
+            {
+                "name": "Smartphones",
+                "filters": [
+                    "Marque",
+                    "Capacité de stockage",
+                    "Taille d’écran",
+                    "Prix",
+                    "Système d’exploitation",
+                    "État"
+                ]
+            },
+            {
+                "name": "Ordinateurs portables / Ordinateurs de bureau",
+                "filters": [
+                    "Marque",
+                    "Prix",
+                    "Disponibilité",
+                    "Gamme PC",
+                    "Mémoire RAM",
+                    "Processeur",
+                    "Taille de l'écran",
+                    "Écran",
+                    "Système d'exploitation",
+                    "Disque dur",
+                    "Carte graphique",
+                    "Chipset graphique",
+                    "Couleur",
+                    "Garantie"
+                ]
+            },
+            {
+                "name": "Tablettes",
+                "filters": [
+                    "Taille d’écran",
+                    "Stockage",
+                    "Système d’exploitation",
+                    "Prix",
+                    "Marque"
+                ]
+            },
+            {
+                "name": "Accessoires",
+                "filters": [
+                    "Type",
+                    "Compatibilité",
+                    "Marque",
+                    "Couleur"
+                ]
+            },
+            {
+                "name": "Téléviseurs",
+                "filters": [
+                    "Taille en pouces",
+                    "Résolution",
+                    "Type d’écran",
+                    "Smart TV",
+                    "Marque"
+                ]
+            }
+        ]
+    },
+    {
+        "domain": "Mode",
+        "categories": [
+            {
+                "name": "Vêtements pour hommes",
+                "filters": [
+                    "Taille",
+                    "Type",
+                    "Couleur",
+                    "Marque",
+                    "Matière",
+                    "Saison"
+                ]
+            },
+            {
+                "name": "Vêtements pour femmes",
+                "filters": [
+                    "Taille",
+                    "Type",
+                    "Couleur",
+                    "Marque",
+                    "Matière",
+                    "Saison"
+                ]
+            },
+            {
+                "name": "Chaussures",
+                "filters": [
+                    "Pointure",
+                    "Genre",
+                    "Type",
+                    "Couleur"
+                ]
+            },
+            {
+                "name": "Sacs",
+                "filters": [
+                    "Type",
+                    "Couleur",
+                    "Marque",
+                    "Matière"
+                ]
+            },
+            {
+                "name": "Accessoires",
+                "filters": [
+                    "Type",
+                    "Couleur",
+                    "Genre",
+                    "Marque"
+                ]
+            }
+        ]
+    },
+    {
+        "domain": "Maison & Cuisine",
+        "categories": [
+            {
+                "name": "Meubles",
+                "filters": [
+                    "Type",
+                    "Matériau",
+                    "Dimensions",
+                    "Couleur"
+                ]
+            },
+            {
+                "name": "Appareils de cuisine",
+                "filters": [
+                    "Type",
+                    "Marque",
+                    "Puissance",
+                    "Capacité"
+                ]
+            },
+            {
+                "name": "Décoration",
+                "filters": [
+                    "Style",
+                    "Couleur",
+                    "Matériau"
+                ]
+            },
+            {
+                "name": "Literie",
+                "filters": [
+                    "Taille",
+                    "Type",
+                    "Matière",
+                    "Couleur"
+                ]
+            },
+            {
+                "name": "Produits de nettoyage",
+                "filters": [
+                    "Usage",
+                    "Format",
+                    "Écologique"
+                ]
+            }
+        ]
+    },
+    {
+        "domain": "Livres",
+        "categories": [
+            {
+                "name": "Fiction",
+                "filters": [
+                    "Auteur",
+                    "Langue",
+                    "Genre",
+                    "Format",
+                    "Public"
+                ]
+            },
+            {
+                "name": "Non-fiction",
+                "filters": [
+                    "Auteur",
+                    "Langue",
+                    "Genre",
+                    "Format",
+                    "Public"
+                ]
+            },
+            {
+                "name": "Éducatif",
+                "filters": [
+                    "Auteur",
+                    "Langue",
+                    "Genre",
+                    "Format",
+                    "Public"
+                ]
+            },
+            {
+                "name": "Bandes dessinées",
+                "filters": [
+                    "Auteur",
+                    "Langue",
+                    "Genre",
+                    "Format",
+                    "Public"
+                ]
+            },
+            {
+                "name": "Livres pour enfants",
+                "filters": [
+                    "Auteur",
+                    "Langue",
+                    "Genre",
+                    "Format",
+                    "Public"
+                ]
+            }
+        ]
+    },
+    {
+        "domain": "Beauté & Soins personnels",
+        "categories": [
+            {
+                "name": "Soins de la peau",
+                "filters": [
+                    "Type de peau",
+                    "Naturel / Bio",
+                    "Sans parfum",
+                    "Marque"
+                ]
+            },
+            {
+                "name": "Soins capillaires",
+                "filters": [
+                    "Type de cheveux",
+                    "Naturel / Bio",
+                    "Sans parfum",
+                    "Marque"
+                ]
+            },
+            {
+                "name": "Maquillage",
+                "filters": [
+                    "Type",
+                    "Couleur",
+                    "Sans parfum",
+                    "Marque"
+                ]
+            },
+            {
+                "name": "Parfums",
+                "filters": [
+                    "Genre",
+                    "Famille olfactive",
+                    "Format"
+                ]
+            },
+            {
+                "name": "Hygiène personnelle",
+                "filters": [
+                    "Type",
+                    "Sans alcool / hypoallergénique",
+                    "Marque"
+                ]
+            }
+        ]
+    },
+    {
+        "domain": "Sports & Plein air",
+        "categories": [
+            {
+                "name": "Équipements de fitness",
+                "filters": [
+                    "Type",
+                    "Poids supporté",
+                    "Marque"
+                ]
+            },
+            {
+                "name": "Matériel de plein air",
+                "filters": [
+                    "Activité",
+                    "Poids",
+                    "Résistance"
+                ]
+            },
+            {
+                "name": "Vêtements de sport",
+                "filters": [
+                    "Taille",
+                    "Type",
+                    "Marque"
+                ]
+            },
+            {
+                "name": "Camping",
+                "filters": [
+                    "Type",
+                    "Capacité",
+                    "Étanchéité"
+                ]
+            },
+            {
+                "name": "Vélos",
+                "filters": [
+                    "Type",
+                    "Taille cadre / roues",
+                    "Vitesse",
+                    "Électrique"
+                ]
+            }
+        ]
+    },
+    {
+        "domain": "Autre",
+        "categories": [
+            {
+                "name": "Non classé",
+                "filters": [
+                    "Nom du produit",
+                    "Date d’ajout",
+                    "Disponibilité",
+                    "État",
+                    "Prix"
+                ]
+            },
+            {
+                "name": "Divers",
+                "filters": [
+                    "Nom du produit",
+                    "Date d’ajout",
+                    "Disponibilité",
+                    "État",
+                    "Prix"
+                ]
+            },
+            {
+                "name": "Catégorie inconnue",
+                "filters": [
+                    "Nom du produit",
+                    "Date d’ajout",
+                    "Disponibilité",
+                    "État",
+                    "Prix"
+                ]
+            },
+            {
+                "name": "Général",
+                "filters": [
+                    "Nom du produit",
+                    "Date d’ajout",
+                    "Disponibilité",
+                    "État",
+                    "Prix"
+                ]
+            }
+        ]
+    }
+]

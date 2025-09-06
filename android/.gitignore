@@ -1,0 +1,67 @@
+# ───── CORE NODE/VITE/VUE ─────
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.vitepress/
+coverage/
+*.local
+*.tsbuildinfo
+
+# ───── SYSTEM FILES ─────
+.DS_Store
+Thumbs.db
+
+# ───── ENV VARIABLES ─────
+.env
+.env.*
+
+# ───── EDITOR SETTINGS ─────
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ───── CYPRESS (if used) ─────
+/cypress/videos/
+/cypress/screenshots/
+
+# ───── CAPACITOR (ANDROID) ─────
+android/.gradle/
+android/app/build/
+android/build/
+android/captures/
+android/.idea/
+android/local.properties
+android/.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ───── CAPACITOR (iOS) ─────
+ios/App/build/
+ios/Pods/
+ios/.symlinks/
+ios/.scannerwork/
+ios/DerivedData/
+*.hprof
+
+# ───── CAPACITOR WEB COPIES ─────
+app/src/main/assets/public/
+app/src/main/assets/capacitor.config.json
+app/src/main/assets/capacitor.plugins.json
+
+# ───── FASTLANE (if used) ─────
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# ───── VSCODE TASKS ─────
+.vscode/tasks.json
